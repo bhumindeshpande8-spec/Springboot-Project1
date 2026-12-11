@@ -134,6 +134,4 @@ Verified with `.\mvnw.cmd clean verify`: all 9 tests passed (8 HTTP integration 
 
 For a manual restart check: create records with Postman, stop and restart the app from the same directory, then rerun the GET-by-ID requests with the saved IDs.
 
-## Submission
 
-All required module operations are implemented. Completed repository: https://github.com/shahkavya23/SpringBoot-Lab. The instructor starter is retained as the upstream remote. The submission form is https://forms.gle/q7ZYxrNwAwsBNYpT9; form submission is a separate step from publishing the source.

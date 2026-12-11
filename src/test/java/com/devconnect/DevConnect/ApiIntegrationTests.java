@@ -46,7 +46,7 @@ class ApiIntegrationTests {
     }
     Map<String, Object> developerBody(String email, String phone) {
         var body = new HashMap<String, Object>();
-        body.put("name", "Kavya"); body.put("email", email); body.put("phoneNumber", phone);
+        body.put("name", "Bhumi"); body.put("email", email); body.put("phoneNumber", phone);
         body.put("bio", "Backend developer"); body.put("yearsOfExperience", 2.5);
         body.put("githubUrl", "https://github.com/example");
         body.put("skillIds", List.of(javaId, javaId));
@@ -63,7 +63,7 @@ class ApiIntegrationTests {
                 "members", List.of(Map.of("developerId", member, "role", "CONTRIBUTOR"))));
     }
     @Test void developerLifecycleUsesDtosAndPreservesServerFields() throws Exception {
-        var original = createDeveloper("kavya@example.com", "+919876543210");
+        var original = createDeveloper("bhumi@example.com", "+919876543210");
         long id = id(original);
         assertEquals(2.5, original.get("yearsOfExperience").doubleValue());
         assertEquals(1, original.get("skills").size());
@@ -71,7 +71,7 @@ class ApiIntegrationTests {
         assertFalse(original.has("projectsEnrolled"));
         assertEquals(original, expect(200, "GET", "/developers/" + id, null));
         assertEquals(1, expect(200, "GET", "/developers", null).size());
-        var put = developerBody("kavya@example.com", "+919876543210");
+        var put = developerBody("bhumi@example.com", "+919876543210");
         put.put("name", "Updated"); put.remove("githubUrl"); put.remove("skillIds");
         var replaced = expect(200, "PUT", "/developers/" + id, put);
         assertEquals(0, replaced.get("skills").size());
