@@ -92,8 +92,8 @@ Example developer create/PUT:
 
 ```json
 {
-  "name": "Kavya Shah",
-  "email": "kavya@example.com",
+  "name": "Bhumi N Deshpande",
+  "email": "bhumi@example.com",
   "phoneNumber": "+919876543210",
   "bio": "Backend developer",
   "yearsOfExperience": 2,
