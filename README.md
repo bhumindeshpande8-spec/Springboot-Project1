@@ -1,4 +1,4 @@
-# DevConnect API — Group A
+# DevConnect API - Group A
 
 Completed from the Group A DevConnect-2 starter, retaining its packages, entities and controller/service/repository layers. Java 17 and the included Maven wrapper are required.
 
@@ -135,3 +135,4 @@ Verified with `.\mvnw.cmd clean verify`: all 9 tests passed (8 HTTP integration 
 For a manual restart check: create records with Postman, stop and restart the app from the same directory, then rerun the GET-by-ID requests with the saved IDs.
 
 
+- Bhumi N Deshpande
